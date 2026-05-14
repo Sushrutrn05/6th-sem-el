@@ -1,0 +1,199 @@
+WARNING:google_genai._api_client:Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:google_genai._api_client:Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 765-670-882
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:26:25] "GET /api/env/geocode?lat=12.97&lon=77.59 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:26:39] "GET /api/env/weather?lat=12.97&lon=77.59 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:26:42] "GET /api/env/soilgrids?lat=12.97&lon=77.59 HTTP/1.1" 200 -
+WARNING:real_weather:Geocode failed for Bengaluru, falling back to simulated
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:26:54] "POST /api/recommend HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:27:44] "POST /api/predict HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'C:\\6th sem el\\6th-sem-main-el\\backend\\api\\geocode_api.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:google_genai._api_client:Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 765-670-882
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:29:23] "POST /api/predict HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'C:\\6th sem el\\6th-sem-main-el\\backend\\api\\geocode_api.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:google_genai._api_client:Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 765-670-882
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:31:27] "POST /api/predict HTTP/1.1" 200 -
+INFO:werkzeug: * Detected change in 'C:\\6th sem el\\6th-sem-main-el\\backend\\api\\weather_api.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:google_genai._api_client:Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 765-670-882
+INFO:werkzeug: * Detected change in 'C:\\6th sem el\\6th-sem-main-el\\backend\\api\\forecast_api.py', reloading
+INFO:werkzeug: * Restarting with stat
+WARNING:google_genai._api_client:Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 765-670-882
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:32:34] "POST /api/predict HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:37:39] "GET /api/env/geocode?lat=12.92602629899973&lon=77.49904 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:37:39] "GET /api/env/geocode?lat=12.92602629899973&lon=77.49904 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:37:39] "GET /api/env/weather?lat=12.92602629899973&lon=77.49904 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:37:39] "GET /api/env/weather?lat=12.92602629899973&lon=77.49904 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Read timed out. (read timeout=10)
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:37:50] "GET /api/env/soilgrids?lat=12.92602629899973&lon=77.49904 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Read timed out. (read timeout=10)
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:38:01] "GET /api/env/soilgrids?lat=12.92602629899973&lon=77.49904 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:38:03] "POST /api/predict HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:53:31] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:53:31] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+ERROR:__main__:Weather proxy error: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?lat=12.924802666666666&lon=77.50003566666666&appid=2c0ef8509d8ae1fbaf7223acac46afb0&units=metric (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:992)')))
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:53:31] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+ERROR:__main__:Weather proxy error: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?lat=12.924802666666666&lon=77.50003566666666&appid=2c0ef8509d8ae1fbaf7223acac46afb0&units=metric (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:992)')))
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:53:31] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Max retries exceeded with url: /soilgrids/v2.0/properties/query?lon=77.50003566666666&lat=12.924802666666666&property=nitrogen&property=phh2o&property=soc&property=sand&property=clay&property=silt&property=cec&depth=0-5cm&value=mean (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:992)')))
+ERROR:__main__:Soil fallback error: HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /reverse?format=json&lat=12.924802666666666&lon=77.50003566666666&accept-language=en (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:992)')))
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:53:32] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Max retries exceeded with url: /soilgrids/v2.0/properties/query?lon=77.50003566666666&lat=12.924802666666666&property=nitrogen&property=phh2o&property=soc&property=sand&property=clay&property=silt&property=cec&depth=0-5cm&value=mean (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:992)')))
+ERROR:__main__:Soil fallback error: HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /reverse?format=json&lat=12.924802666666666&lon=77.50003566666666&accept-language=en (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:992)')))
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:53:32] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:53:37] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+ERROR:__main__:Weather proxy error: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Max retries exceeded with url: /data/2.5/weather?lat=12.924802666666666&lon=77.50003566666666&appid=2c0ef8509d8ae1fbaf7223acac46afb0&units=metric (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:992)')))
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:53:37] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Max retries exceeded with url: /soilgrids/v2.0/properties/query?lon=77.50003566666666&lat=12.924802666666666&property=nitrogen&property=phh2o&property=soc&property=sand&property=clay&property=silt&property=cec&depth=0-5cm&value=mean (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:992)')))
+ERROR:__main__:Soil fallback error: HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Max retries exceeded with url: /reverse?format=json&lat=12.924802666666666&lon=77.50003566666666&accept-language=en (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate in certificate chain (_ssl.c:992)')))
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:53:37] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:55:55] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:55:55] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:56:04] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:56:04] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:56:08] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:56:08] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:56:15] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:56:16] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:56:16] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:56:27] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:56:32] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:56:56] "POST /api/predict HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:11] "GET /api/crops HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:11] "GET /api/crops HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/paddy.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/coffee.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/maize.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/capsicum.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/tomato.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/potato.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/sugarcane.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/ragi.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/soyabean.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/grape.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/orange.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:12] "[36mGET /api/image/apple.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:53] "GET /api/env/geocode?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:56] "GET /api/env/weather?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:56] "GET /api/env/geocode?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:58] "GET /api/env/weather?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:57:59] "GET /api/env/soilgrids?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:58:02] "GET /api/env/soilgrids?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 14:58:12] "POST /api/predict HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:00:36] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:00:40] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:00:41] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:00:41] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:00:42] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Read timed out. (read timeout=10)
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:00:58] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "GET /api/crops HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "GET /api/crops HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/paddy.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/ragi.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/coffee.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/sugarcane.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/tomato.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/potato.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/maize.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/capsicum.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/soyabean.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/grape.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/orange.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:03:20] "[36mGET /api/image/apple.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "GET /api/crops HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "GET /api/crops HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/paddy.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/ragi.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/coffee.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/tomato.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/sugarcane.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/potato.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/maize.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/capsicum.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/soyabean.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/grape.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/orange.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:54] "[36mGET /api/image/apple.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:55] "GET /api/env/geocode?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:55] "GET /api/env/weather?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:msp_fetcher:Fetching live MSP for Paddy
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:57] "GET /api/crops/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:58] "GET /api/env/geocode?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:04:58] "GET /api/env/weather?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:04] "GET /api/env/geocode?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:05] "GET /api/env/weather?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:07] "GET /api/env/geocode?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:07] "GET /api/env/weather?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Read timed out. (read timeout=10)
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:09] "GET /api/env/soilgrids?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Read timed out. (read timeout=10)
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:23] "GET /api/env/soilgrids?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:35] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:36] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:36] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:36] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Read timed out. (read timeout=10)
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:37] "GET /api/env/soilgrids?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Read timed out. (read timeout=10)
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:41] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:41] "GET /api/env/soilgrids?lat=12.924845499999998&lon=77.50004200000001 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:05:42] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:09:35] "GET /api/env/geocode?lat=12.925015&lon=77.501209 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:09:36] "GET /api/env/weather?lat=12.925015&lon=77.501209 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Read timed out. (read timeout=10)
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:09:53] "GET /api/env/soilgrids?lat=12.925015&lon=77.501209 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:10:33] "GET /api/env/geocode?lat=12.925015&lon=77.501209 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:10:33] "GET /api/env/geocode?lat=12.925015&lon=77.501209 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:10:37] "GET /api/env/weather?lat=12.925015&lon=77.501209 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:10:37] "GET /api/env/weather?lat=12.925015&lon=77.501209 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Read timed out. (read timeout=10)
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:10:52] "GET /api/env/soilgrids?lat=12.925015&lon=77.501209 HTTP/1.1" 200 -
+WARNING:__main__:SoilGrids fetch failed: HTTPSConnectionPool(host='rest.isric.org', port=443): Read timed out. (read timeout=10)
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:11:02] "GET /api/env/soilgrids?lat=12.925015&lon=77.501209 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:14:50] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:14:50] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:14:53] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:14:53] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:00] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:11] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "GET /api/crops HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "GET /api/crops HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/paddy.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/coffee.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/sugarcane.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/tomato.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/ragi.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/potato.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/maize.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/capsicum.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/soyabean.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/grape.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/orange.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:33] "[36mGET /api/image/apple.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:37] "GET /api/crops/1 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:52] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:52] "GET /api/crops HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:52] "GET /api/crops HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:53] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:55] "GET /api/env/geocode?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:15:55] "GET /api/env/weather?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:16:02] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -
+INFO:msp_fetcher:Fetching live MSP for Coffee
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:16:02] "GET /api/crops/3 HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/May/2026 15:16:11] "GET /api/env/soilgrids?lat=12.924802666666666&lon=77.50003566666666 HTTP/1.1" 200 -

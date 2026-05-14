@@ -1,0 +1,21 @@
+CRITICAL: OpenRouter API key missing or invalid. Please set GEMINI_API_KEY=sk-or-v1-...
+Warning: ML Libraries (torch, etc.) not found. Using Mock Inference Fallback. Error: ModuleNotFoundError: No module named 'timm'
+ * Serving Flask app 'app'
+ * Debug mode: on
+CRITICAL: OpenRouter API key missing or invalid. Please set GEMINI_API_KEY=sk-or-v1-...
+Warning: ML Libraries (torch, etc.) not found. Using Mock Inference Fallback. Error: ModuleNotFoundError: No module named 'timm'
+Geocode response: {'cod': 401, 'message': 'Invalid API key. Please see https://openweathermap.org/faq#error401 for more info.'}
+Geocode error: string indices must be integers, not 'str'
+Geocode response: {'cod': 401, 'message': 'Invalid API key. Please see https://openweathermap.org/faq#error401 for more info.'}
+Geocode error: string indices must be integers, not 'str'
+Geocode response: {'cod': 401, 'message': 'Invalid API key. Please see https://openweathermap.org/faq#error401 for more info.'}
+Geocode error: string indices must be integers, not 'str'
+CRITICAL: OpenRouter API key missing or invalid. Please set GEMINI_API_KEY=sk-or-v1-...
+Warning: ML Libraries (torch, etc.) not found. Using Mock Inference Fallback. Error: ModuleNotFoundError: No module named 'timm'
+Geocode error: 'charmap' codec can't encode character '\u2192' in position 27: character maps to <undefined>
+CRITICAL: OpenRouter API key missing or invalid. Please set GEMINI_API_KEY=sk-or-v1-...
+Warning: ML Libraries (torch, etc.) not found. Using Mock Inference Fallback. Error: ModuleNotFoundError: No module named 'timm'
+Geocode (local): Bengaluru -> (12.97, 77.59)
+Weather API HTTP error: 401
+CRITICAL: OpenRouter API key missing or invalid. Please set GEMINI_API_KEY=sk-or-v1-...
+Warning: ML Libraries (torch, etc.) not found. Using Mock Inference Fallback. Error: ModuleNotFoundError: No module named 'timm'
